@@ -1,0 +1,37 @@
+# 自动刷新 CommitPet 配置模板
+# 在 GitHub 网页端打开本仓库 -> Add file -> Create new file -> 文件名填：
+#   .github/workflows/commitpet.yml
+# 把下方内容粘贴进去并提交，即可每 12 小时自动刷新主页宠物！
+
+name: Update CommitPet
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate CommitPet SVG
+        uses: lunar-veil-wisp/my-darling@main
+        with:
+          username: "lunar-veil-wisp"
+          pet: "cat"
+          theme: "auto"
+          lang: "zh"
+          timezone_offset: "8"
+          output_dir: "dist"
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
