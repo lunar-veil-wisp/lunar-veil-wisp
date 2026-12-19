@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="268" viewBox="0 0 540 268" role="img" aria-label="赛博橘猫 - CommitPet">
+  <title>赛博橘猫 (@lunar-veil-wisp · 全栈造物主) - CommitPet</title>
+  <style>
+    .cp-pixel { shape-rendering: crispEdges; }
+    .cp-frame-a { animation: cpBlinkA 2.4s steps(1, end) infinite; }
+    .cp-frame-b { animation: cpBlinkB 2.4s steps(1, end) infinite; }
+    .cp-bounce { animation: cpBounce 1.8s ease-in-out infinite; }
+    .cp-bounce-fast { animation: cpBounceFast 0.75s ease-in-out infinite; }
+    .cp-breathe-slow { animation: cpBreathe 3.2s ease-in-out infinite; }
+    .cp-shadow { animation: cpShadow 1.8s ease-in-out infinite; transform-origin: 100px 173px; }
+    .cp-float-slow { animation: cpFloat 2.4s ease-in-out infinite; }
+    .cp-heart { animation: cpHeart 2.2s ease-out infinite; }
+    .cp-flame { animation: cpFlame 0.6s ease-in-out infinite; }
+    .cp-flame-alt { animation: cpFlame 0.6s ease-in-out 0.3s infinite; }
+    .cp-cloud { animation: cpCloud 9s linear infinite; }
+    .cp-cloud-slow { animation: cpCloud 13s linear infinite; }
+    .cp-twinkle-a { animation: cpTwinkle 1.8s ease-in-out infinite; }
+    .cp-twinkle-b { animation: cpTwinkle 2.4s ease-in-out 0.9s infinite; }
+    .cp-zzz-1 { animation: cpZzz 2.6s ease-out infinite; }
+    .cp-zzz-2 { animation: cpZzz 2.6s ease-out 1.1s infinite; }
+
+    @keyframes cpBlinkA { 0%, 78% { opacity: 1; } 78.1%, 100% { opacity: 0; } }
+    @keyframes cpBlinkB { 0%, 78% { opacity: 0; } 78.1%, 100% { opacity: 1; } }
+    @keyframes cpBounce { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes cpBounceFast { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes cpBreathe { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.5px); } }
+    @keyframes cpShadow { 0%, 100% { transform: scaleX(1); opacity: 0.28; } 50% { transform: scaleX(0.86); opacity: 0.18; } }
+    @keyframes cpFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes cpHeart { 0% { transform: translateY(4px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-14px); opacity: 0; } }
+    @keyframes cpFlame { 0%, 100% { transform: translateY(0px) scaleY(1); } 50% { transform: translateY(-3px) scaleY(1.08); } }
+    @keyframes cpCloud { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(8px); } }
+    @keyframes cpTwinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes cpZzz { 0% { transform: translate(0px, 6px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translate(8px, -14px); opacity: 0; } }
+  </style>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="538" height="266" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Left Living Pixel Sanctuary -->
+  <g class="cp-pixel">
+    
+    <!-- Living Sanctuary Viewport -->
+    <rect x="16" y="16" width="168" height="180" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+    <!-- Window -->
+    <rect x="28" y="26" width="70" height="42" rx="2" fill="#0b1026" stroke="#30363d" stroke-width="3"/>
+    
+      <rect x="36" y="32" width="4" height="4" fill="#fde047" class="cp-twinkle-a"/>
+      <rect x="68" y="40" width="4" height="4" fill="#fde047" class="cp-twinkle-b"/>
+      <rect x="52" y="52" width="3" height="3" fill="#fde047" class="cp-twinkle-a"/>
+      <rect x="82" y="30" width="8" height="12" fill="#fde047"/>
+      <rect x="78" y="34" width="4" height="4" fill="#fde047"/>
+      <rect x="84" y="32" width="6" height="8" fill="#0b1026"/>
+    
+    <rect x="61" y="26" width="3" height="42" fill="#30363d"/>
+    <rect x="28" y="46" width="70" height="3" fill="#30363d"/>
+
+    <!-- Language Wall Poster -->
+    <rect x="114" y="28" width="56" height="36" rx="2" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <rect x="120" y="34" width="10" height="10" rx="2" fill="#f1e05a"/>
+    <rect x="134" y="36" width="28" height="3" fill="#8b949e" opacity="0.7"/>
+    <rect x="134" y="42" width="18" height="3" fill="#8b949e" opacity="0.45"/>
+    <rect x="120" y="51" width="42" height="5" fill="#f1e05a" opacity="0.55"/>
+
+    
+
+    <!-- Floor -->
+    <path d="M17 148 H183 V184 A11 11 0 0 1 172 195 H28 A11 11 0 0 1 17 184 Z" fill="#21262d"/>
+    <line x1="17" y1="148" x2="183" y2="148" stroke="#30363d" stroke-width="2"/>
+
+    <!-- Mat -->
+    <rect x="44" y="166" width="112" height="14" rx="4" fill="#1f2937" opacity="0.85"/>
+    <rect x="52" y="170" width="96" height="6" rx="2" fill="#f1e05a" opacity="0.35"/>
+
+    
+    
+    
+  
+
+    <!-- Ground Shadow -->
+    <ellipse cx="100" cy="173" rx="30" ry="5" fill="#000000" class="cp-shadow"/>
+
+    <!-- Multi-Frame Pixel Pet -->
+    <g class="cp-bounce">
+      <g class="cp-frame-a"><rect x="70" y="99" width="10" height="5" fill="#261c15"/><rect x="110" y="99" width="10" height="5" fill="#261c15"/><rect x="65" y="104" width="5" height="5" fill="#261c15"/><rect x="70" y="104" width="5" height="5" fill="#fb7185"/><rect x="75" y="104" width="10" height="5" fill="#261c15"/><rect x="105" y="104" width="10" height="5" fill="#261c15"/><rect x="115" y="104" width="5" height="5" fill="#fb7185"/><rect x="120" y="104" width="5" height="5" fill="#261c15"/><rect x="65" y="109" width="5" height="5" fill="#261c15"/><rect x="70" y="109" width="5" height="5" fill="#f59e42"/><rect x="75" y="109" width="5" height="5" fill="#fb7185"/><rect x="80" y="109" width="30" height="5" fill="#261c15"/><rect x="110" y="109" width="5" height="5" fill="#fb7185"/><rect x="115" y="109" width="5" height="5" fill="#f59e42"/><rect x="120" y="109" width="5" height="5" fill="#261c15"/><rect x="65" y="114" width="5" height="5" fill="#261c15"/><rect x="70" y="114" width="10" height="5" fill="#f59e42"/><rect x="80" y="114" width="5" height="5" fill="#d97724"/><rect x="85" y="114" width="5" height="5" fill="#f59e42"/><rect x="90" y="114" width="5" height="5" fill="#d97724"/><rect x="95" y="114" width="5" height="5" fill="#f59e42"/><rect x="100" y="114" width="5" height="5" fill="#d97724"/><rect x="105" y="114" width="5" height="5" fill="#f59e42"/><rect x="110" y="114" width="5" height="5" fill="#d97724"/><rect x="115" y="114" width="5" height="5" fill="#f59e42"/><rect x="120" y="114" width="5" height="5" fill="#261c15"/><rect x="65" y="119" width="5" height="5" fill="#261c15"/><rect x="70" y="119" width="50" height="5" fill="#f59e42"/><rect x="120" y="119" width="5" height="5" fill="#261c15"/><rect x="65" y="124" width="5" height="5" fill="#261c15"/><rect x="70" y="124" width="10" height="5" fill="#f59e42"/><rect x="80" y="124" width="5" height="5" fill="#1c1917"/><rect x="85" y="124" width="5" height="5" fill="#ffffff"/><rect x="90" y="124" width="10" height="5" fill="#f59e42"/><rect x="100" y="124" width="5" height="5" fill="#1c1917"/><rect x="105" y="124" width="5" height="5" fill="#ffffff"/><rect x="110" y="124" width="10" height="5" fill="#f59e42"/><rect x="120" y="124" width="5" height="5" fill="#261c15"/><rect x="65" y="129" width="5" height="5" fill="#261c15"/><rect x="70" y="129" width="5" height="5" fill="#f59e42"/><rect x="75" y="129" width="5" height="5" fill="#fb7185"/><rect x="80" y="129" width="5" height="5" fill="#f59e42"/><rect x="85" y="129" width="5" height="5" fill="#fff7ed"/><rect x="90" y="129" width="10" height="5" fill="#fb7185"/><rect x="100" y="129" width="5" height="5" fill="#fff7ed"/><rect x="105" y="129" width="5" height="5" fill="#f59e42"/><rect x="110" y="129" width="5" height="5" fill="#fb7185"/><rect x="115" y="129" width="5" height="5" fill="#f59e42"/><rect x="120" y="129" width="5" height="5" fill="#261c15"/><rect x="70" y="134" width="10" height="5" fill="#261c15"/><rect x="80" y="134" width="5" height="5" fill="#f59e42"/><rect x="85" y="134" width="20" height="5" fill="#fff7ed"/><rect x="105" y="134" width="5" height="5" fill="#f59e42"/><rect x="110" y="134" width="10" height="5" fill="#261c15"/><rect x="125" y="134" width="10" height="5" fill="#261c15"/><rect x="70" y="139" width="5" height="5" fill="#261c15"/><rect x="75" y="139" width="5" height="5" fill="#f59e42"/><rect x="80" y="139" width="25" height="5" fill="#fff7ed"/><rect x="105" y="139" width="5" height="5" fill="#f59e42"/><rect x="110" y="139" width="5" height="5" fill="#261c15"/><rect x="120" y="139" width="5" height="5" fill="#261c15"/><rect x="125" y="139" width="5" height="5" fill="#f59e42"/><rect x="130" y="139" width="5" height="5" fill="#261c15"/><rect x="70" y="144" width="5" height="5" fill="#261c15"/><rect x="75" y="144" width="5" height="5" fill="#f59e42"/><rect x="80" y="144" width="25" height="5" fill="#fff7ed"/><rect x="105" y="144" width="5" height="5" fill="#f59e42"/><rect x="110" y="144" width="5" height="5" fill="#261c15"/><rect x="120" y="144" width="5" height="5" fill="#261c15"/><rect x="125" y="144" width="5" height="5" fill="#d97724"/><rect x="130" y="144" width="5" height="5" fill="#261c15"/><rect x="70" y="149" width="5" height="5" fill="#261c15"/><rect x="75" y="149" width="10" height="5" fill="#f59e42"/><rect x="85" y="149" width="20" height="5" fill="#fff7ed"/><rect x="105" y="149" width="10" height="5" fill="#f59e42"/><rect x="115" y="149" width="5" height="5" fill="#261c15"/><rect x="120" y="149" width="10" height="5" fill="#f59e42"/><rect x="130" y="149" width="5" height="5" fill="#261c15"/><rect x="70" y="154" width="5" height="5" fill="#261c15"/><rect x="75" y="154" width="15" height="5" fill="#f59e42"/><rect x="90" y="154" width="10" height="5" fill="#fff7ed"/><rect x="100" y="154" width="15" height="5" fill="#f59e42"/><rect x="115" y="154" width="15" height="5" fill="#261c15"/><rect x="70" y="159" width="5" height="5" fill="#261c15"/><rect x="75" y="159" width="10" height="5" fill="#fff7ed"/><rect x="85" y="159" width="5" height="5" fill="#261c15"/><rect x="90" y="159" width="15" height="5" fill="#f59e42"/><rect x="105" y="159" width="5" height="5" fill="#261c15"/><rect x="110" y="159" width="10" height="5" fill="#fff7ed"/><rect x="120" y="159" width="5" height="5" fill="#261c15"/><rect x="75" y="164" width="10" height="5" fill="#261c15"/><rect x="90" y="164" width="10" height="5" fill="#261c15"/><rect x="105" y="164" width="10" height="5" fill="#261c15"/></g>
+      <g class="cp-frame-b"><rect x="70" y="99" width="10" height="5" fill="#261c15"/><rect x="110" y="99" width="10" height="5" fill="#261c15"/><rect x="65" y="104" width="5" height="5" fill="#261c15"/><rect x="70" y="104" width="5" height="5" fill="#fb7185"/><rect x="75" y="104" width="10" height="5" fill="#261c15"/><rect x="105" y="104" width="10" height="5" fill="#261c15"/><rect x="115" y="104" width="5" height="5" fill="#fb7185"/><rect x="120" y="104" width="5" height="5" fill="#261c15"/><rect x="65" y="109" width="5" height="5" fill="#261c15"/><rect x="70" y="109" width="5" height="5" fill="#f59e42"/><rect x="75" y="109" width="5" height="5" fill="#fb7185"/><rect x="80" y="109" width="30" height="5" fill="#261c15"/><rect x="110" y="109" width="5" height="5" fill="#fb7185"/><rect x="115" y="109" width="5" height="5" fill="#f59e42"/><rect x="120" y="109" width="5" height="5" fill="#261c15"/><rect x="65" y="114" width="5" height="5" fill="#261c15"/><rect x="70" y="114" width="10" height="5" fill="#f59e42"/><rect x="80" y="114" width="5" height="5" fill="#d97724"/><rect x="85" y="114" width="5" height="5" fill="#f59e42"/><rect x="90" y="114" width="5" height="5" fill="#d97724"/><rect x="95" y="114" width="5" height="5" fill="#f59e42"/><rect x="100" y="114" width="5" height="5" fill="#d97724"/><rect x="105" y="114" width="5" height="5" fill="#f59e42"/><rect x="110" y="114" width="5" height="5" fill="#d97724"/><rect x="115" y="114" width="5" height="5" fill="#f59e42"/><rect x="120" y="114" width="5" height="5" fill="#261c15"/><rect x="65" y="119" width="5" height="5" fill="#261c15"/><rect x="70" y="119" width="50" height="5" fill="#f59e42"/><rect x="120" y="119" width="5" height="5" fill="#261c15"/><rect x="65" y="124" width="5" height="5" fill="#261c15"/><rect x="70" y="124" width="10" height="5" fill="#f59e42"/><rect x="80" y="124" width="10" height="5" fill="#1c1917"/><rect x="90" y="124" width="10" height="5" fill="#f59e42"/><rect x="100" y="124" width="10" height="5" fill="#1c1917"/><rect x="110" y="124" width="10" height="5" fill="#f59e42"/><rect x="120" y="124" width="5" height="5" fill="#261c15"/><rect x="65" y="129" width="5" height="5" fill="#261c15"/><rect x="70" y="129" width="5" height="5" fill="#f59e42"/><rect x="75" y="129" width="5" height="5" fill="#fb7185"/><rect x="80" y="129" width="5" height="5" fill="#f59e42"/><rect x="85" y="129" width="5" height="5" fill="#fff7ed"/><rect x="90" y="129" width="10" height="5" fill="#fb7185"/><rect x="100" y="129" width="5" height="5" fill="#fff7ed"/><rect x="105" y="129" width="5" height="5" fill="#f59e42"/><rect x="110" y="129" width="5" height="5" fill="#fb7185"/><rect x="115" y="129" width="5" height="5" fill="#f59e42"/><rect x="120" y="129" width="5" height="5" fill="#261c15"/><rect x="70" y="134" width="10" height="5" fill="#261c15"/><rect x="80" y="134" width="5" height="5" fill="#f59e42"/><rect x="85" y="134" width="20" height="5" fill="#fff7ed"/><rect x="105" y="134" width="5" height="5" fill="#f59e42"/><rect x="110" y="134" width="10" height="5" fill="#261c15"/><rect x="130" y="134" width="10" height="5" fill="#261c15"/><rect x="70" y="139" width="5" height="5" fill="#261c15"/><rect x="75" y="139" width="5" height="5" fill="#f59e42"/><rect x="80" y="139" width="25" height="5" fill="#fff7ed"/><rect x="105" y="139" width="5" height="5" fill="#f59e42"/><rect x="110" y="139" width="5" height="5" fill="#261c15"/><rect x="125" y="139" width="5" height="5" fill="#261c15"/><rect x="130" y="139" width="5" height="5" fill="#f59e42"/><rect x="135" y="139" width="5" height="5" fill="#261c15"/><rect x="70" y="144" width="5" height="5" fill="#261c15"/><rect x="75" y="144" width="5" height="5" fill="#f59e42"/><rect x="80" y="144" width="25" height="5" fill="#fff7ed"/><rect x="105" y="144" width="5" height="5" fill="#f59e42"/><rect x="110" y="144" width="5" height="5" fill="#261c15"/><rect x="120" y="144" width="5" height="5" fill="#261c15"/><rect x="125" y="144" width="5" height="5" fill="#d97724"/><rect x="130" y="144" width="5" height="5" fill="#261c15"/><rect x="70" y="149" width="5" height="5" fill="#261c15"/><rect x="75" y="149" width="10" height="5" fill="#f59e42"/><rect x="85" y="149" width="20" height="5" fill="#fff7ed"/><rect x="105" y="149" width="10" height="5" fill="#f59e42"/><rect x="115" y="149" width="5" height="5" fill="#261c15"/><rect x="120" y="149" width="10" height="5" fill="#f59e42"/><rect x="130" y="149" width="5" height="5" fill="#261c15"/><rect x="70" y="154" width="5" height="5" fill="#261c15"/><rect x="75" y="154" width="15" height="5" fill="#f59e42"/><rect x="90" y="154" width="10" height="5" fill="#fff7ed"/><rect x="100" y="154" width="15" height="5" fill="#f59e42"/><rect x="115" y="154" width="15" height="5" fill="#261c15"/><rect x="70" y="159" width="5" height="5" fill="#261c15"/><rect x="75" y="159" width="10" height="5" fill="#fff7ed"/><rect x="85" y="159" width="5" height="5" fill="#261c15"/><rect x="90" y="159" width="15" height="5" fill="#f59e42"/><rect x="105" y="159" width="5" height="5" fill="#261c15"/><rect x="110" y="159" width="10" height="5" fill="#fff7ed"/><rect x="120" y="159" width="5" height="5" fill="#261c15"/><rect x="75" y="164" width="10" height="5" fill="#261c15"/><rect x="90" y="164" width="10" height="5" fill="#261c15"/><rect x="105" y="164" width="10" height="5" fill="#261c15"/></g>
+    </g>
+
+    <!-- Mood Props & Prestige Crown -->
+    
+      <g class="cp-float-slow" transform="translate(32, 134)">
+        <rect x="6" y="0" width="3" height="3" fill="#cbd5e1"/><rect x="15" y="0" width="3" height="3" fill="#cbd5e1"/><rect x="3" y="3" width="3" height="3" fill="#cbd5e1"/><rect x="12" y="3" width="3" height="3" fill="#cbd5e1"/><rect x="0" y="6" width="18" height="3" fill="#261c15"/><rect x="0" y="9" width="3" height="3" fill="#261c15"/><rect x="3" y="9" width="12" height="3" fill="#78350f"/><rect x="15" y="9" width="6" height="3" fill="#261c15"/><rect x="0" y="12" width="3" height="3" fill="#261c15"/><rect x="3" y="12" width="12" height="3" fill="#f8fafc"/><rect x="15" y="12" width="3" height="3" fill="#261c15"/><rect x="21" y="12" width="3" height="3" fill="#261c15"/><rect x="0" y="15" width="3" height="3" fill="#261c15"/><rect x="3" y="15" width="12" height="3" fill="#f8fafc"/><rect x="15" y="15" width="6" height="3" fill="#261c15"/><rect x="0" y="18" width="3" height="3" fill="#261c15"/><rect x="3" y="18" width="12" height="3" fill="#f8fafc"/><rect x="15" y="18" width="3" height="3" fill="#261c15"/><rect x="3" y="21" width="12" height="3" fill="#261c15"/>
+      </g>
+    
+  </g>
+
+  <!-- Right Developer RPG HUD -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'PingFang SC', 'Microsoft YaHei', monospace">
+    <!-- Pet Title, Username & Developer Class -->
+    <text x="200" y="36" font-size="16" font-weight="700" fill="#f0f6fc">赛博橘猫</text>
+    <text x="200" y="54" font-size="12" fill="#8b949e">@lunar-veil-wisp · 全栈造物主</text>
+
+    <!-- Tier Rank Pill -->
+    <rect x="404" y="19" width="120" height="24" rx="12" fill="#27201b" stroke="#a16207" stroke-width="1.2"/>
+    <text x="464" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">LV.2 萌新孵化</text>
+
+    <!-- Live Mood & Easter Egg Banner -->
+    <rect x="200" y="64" width="324" height="26" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="210" y="81" font-size="12" fill="#f0f6fc">☕ 深夜修仙 · 凌晨 Commit，咖啡续命</text>
+
+    <!-- Dual Side-by-Side HP & EXP Bars -->
+    <text x="200" y="106" font-size="12" font-weight="600" fill="#8b949e">活力 96% · 连击 1天</text>
+    <rect x="200" y="112" width="156" height="9" rx="4.5" fill="#21262d"/>
+    <rect x="200" y="112" width="150" height="9" rx="4.5" fill="#3fb950"/>
+
+    <text x="368" y="106" font-size="12" font-weight="600" fill="#8b949e">EXP 105/112</text>
+    <rect x="368" y="112" width="156" height="9" rx="4.5" fill="#21262d"/>
+    <rect x="368" y="112" width="147" height="9" rx="4.5" fill="#a371f7"/>
+
+    <!-- Tech Stack DNA Bar -->
+    
+    <text x="200" y="142" font-size="12" font-weight="600" fill="#8b949e">技术栈基因</text>
+    <text x="524" y="142" text-anchor="end" font-size="12" fill="#8b949e">JavaScript 67% · C 33%</text>
+    <rect x="200" y="148" width="324" height="8" rx="4" fill="#21262d"/>
+    <rect x="200" y="148" width="215" height="8" rx="3" fill="#f1e05a"/><rect x="417" y="148" width="107" height="8" rx="3" fill="#555555"/>
+  
+
+    <!-- 4 Engineering Stat Chips -->
+    <g transform="translate(200, 170)">
+      <rect x="0" y="0" width="76" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="38" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="#f0f6fc">★ 3</text>
+
+      <rect x="82" y="0" width="76" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="120" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="#f0f6fc">PR 0</text>
+
+      <rect x="164" y="0" width="77" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="202.5" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="#f0f6fc">周 8</text>
+
+      <rect x="247" y="0" width="77" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="285.5" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="#f0f6fc">年 14</text>
+    </g>
+
+    <!-- Bottom Achievement Trophy Case -->
+    
+    <rect x="16" y="208" width="508" height="44" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <text x="28" y="234" font-size="12" font-weight="700" fill="#f0f6fc">🏆 成就 2/6</text>
+    
+        <g transform="translate(122, 217)">
+          <rect x="0" y="0" width="93" height="26" rx="7" fill="#27201b" stroke="#a16207" stroke-width="1.2"/>
+          <text x="46.5" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">✨ 初获星光</text>
+        </g>
+      
+        <g transform="translate(221, 217)">
+          <rect x="0" y="0" width="93" height="26" rx="7" fill="#27201b" stroke="#a16207" stroke-width="1.2"/>
+          <text x="46.5" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">🌱 开源起航</text>
+        </g>
+      
+        <g transform="translate(320, 217)">
+          <rect x="0" y="0" width="93" height="26" rx="7" fill="#11161d" stroke="#30363d" stroke-width="1.2" stroke-dasharray="3 2"/>
+          <text x="46.5" y="17" text-anchor="middle" font-size="12" font-weight="500" fill="#6e7681">🔒 铁人连击</text>
+        </g>
+      
+        <g transform="translate(419, 217)">
+          <rect x="0" y="0" width="93" height="26" rx="7" fill="#11161d" stroke="#30363d" stroke-width="1.2" stroke-dasharray="3 2"/>
+          <text x="46.5" y="17" text-anchor="middle" font-size="12" font-weight="500" fill="#6e7681">🔒 高产引擎</text>
+        </g>
+      
+  
+  </g>
+</svg>
