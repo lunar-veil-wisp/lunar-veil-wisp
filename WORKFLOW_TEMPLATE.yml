@@ -21,7 +21,7 @@ jobs:
         uses: lunar-veil-wisp/my-darling@main
         with:
           username: "lunar-veil-wisp"
-          pet: "cat"
+          pet: "deepseek" # 可选: deepseek | zhipu | gpt | gemini | claude | cat | capybara | bonsai
           theme: "auto"
           lang: "zh"
           timezone_offset: "8"
